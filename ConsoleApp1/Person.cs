@@ -19,7 +19,7 @@ internal class Person
         {
             throw new ArgumentException("Gender must be either 'Male' or 'Female'.");
         }
-
+    }
 
     public Person(string name, int age, string gender)
     {
